@@ -9,10 +9,10 @@ Subject: reproducible-buildinfo
  1 file changed, 2 insertions(+)
 
 diff --git a/Makefile.pre.in b/Makefile.pre.in
-index 74df181..8e70690 100644
+index 7e34cda..12cc1bb 100644
 --- a/Makefile.pre.in
 +++ b/Makefile.pre.in
-@@ -1698,6 +1698,8 @@ Modules/getbuildinfo.o: $(PARSER_OBJS) \
+@@ -1699,6 +1699,8 @@ Modules/getbuildinfo.o: $(PARSER_OBJS) \
  	      -DGITVERSION="\"`LC_ALL=C $(GITVERSION)`\"" \
  	      -DGITTAG="\"`LC_ALL=C $(GITTAG)`\"" \
  	      -DGITBRANCH="\"`LC_ALL=C $(GITBRANCH)`\"" \
