@@ -1,3 +1,9 @@
+python3.13 (3.13.18-20-g4e9d319209-1+resolute1) resolute; urgency=medium
+
+  * Update to v3.13.18-20-g4e9d319209.
+
+ -- Anthony Sottile (deadsnakes) <asottile+deadsnakes@umich.edu>  Mon, 28 Dec 2026 19:26:26 +0000
+
 python3.13 (3.13.18-19-gc710551691-1+resolute1) resolute; urgency=medium
 
   * Update to v3.13.18-19-gc710551691.
